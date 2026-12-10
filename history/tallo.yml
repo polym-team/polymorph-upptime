@@ -1,7 +1,7 @@
 url: https://tallo.polymorph.co.kr
-status: up
-code: 200
-responseTime: 1977
-lastUpdated: 2026-12-09T07:29:59.086Z
+status: down
+code: 503
+responseTime: 89
+lastUpdated: 2026-12-10T07:44:13.589Z
 startTime: 2026-08-13T09:29:54.301Z
 generator: Upptime <https://github.com/upptime/upptime>
