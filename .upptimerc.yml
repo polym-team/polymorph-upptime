@@ -3,8 +3,6 @@ repo: polymorph-upptime
 
 sites:
   # >>> polymorph-app 앱 (생성됨 — pnpm sync:upptime)
-  - name: Autto
-    url: https://autto.polymorph.co.kr
   - name: Design Kit
     url: https://design-kit.polymorph.co.kr
   - name: Jibsayo
@@ -19,8 +17,8 @@ sites:
     url: https://polytalk.polymorph.co.kr
   - name: Rootbeer Employee Mall
     url: https://rootbeer-employee-mall.polymorph.co.kr
-  - name: Tallo
-    url: https://tallo.polymorph.co.kr
+  - name: Skystamp
+    url: https://skystamp.polymorph.co.kr
   # <<< polymorph-app 앱
   - name: Official Website (www)
     url: https://www.polymorph.co.kr
